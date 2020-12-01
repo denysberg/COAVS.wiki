@@ -1,0 +1,1 @@
+Registre notificação de casos suspeitos. Consulte relatórios e atividades recentes. Acompanhe a atual situação epidemiológica.
