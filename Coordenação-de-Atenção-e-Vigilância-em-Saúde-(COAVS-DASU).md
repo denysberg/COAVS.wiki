@@ -1,0 +1,1 @@
+O núcleo de vigilância em saúde visa contribuir, de maneira imediata, com as ações de vigilância, coordenação e inteligência, para riscos à saúde além de elo com atores externos como a vigilância epidemiológica, sanitária e ambiental da Secretaria de Saúde do DF, pilares da Vigilância em Saúde.
